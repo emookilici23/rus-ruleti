@@ -16,4 +16,13 @@ def rus_ruleti():
         print("Merhaba", ad, "18 yaşından küçükler oynayamaz")
         return  
 
-rus_ruleti()       
+
+        hazne = [0, 0, 0, 0, 0, 1]
+        random.shuffle(hazne) 
+        for i in range(6):
+            input(f"[{i+1}] Tetiği çekmek için enter bas!:")
+            print("Tetik çekiliyor!!!")
+            print("___________________________________________")
+            time.sleep(1.5)
+rus_ruleti()           
+
