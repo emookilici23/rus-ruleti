@@ -23,6 +23,26 @@ def rus_ruleti():
             input(f"[{i+1}] Tetiği çekmek için enter bas!:")
             print("Tetik çekiliyor!!!")
             print("___________________________________________")
-            time.sleep(1.5)
-rus_ruleti()           
+            time.sleep(1.5) 
+
+            if hazne[i] == 1:
+                print("Vuruldun")
+                print("-------")
+                print("OYUN SONA ERDİ, KAYBETTİN")
+                
+                
+            elif hazne[i]==0:
+                print("Mermi çıkmadı, paçayi yırttin.")
+                print("<<><><><><><><><><><><><><><><><><><><><>>")
+                
+            
+            else:
+             print("OYUNU KAZANDIN, TEBRİKLERR")
+
+    else:
+         print("Merhaba",ad,",","18 yaşından kücükler oynayamaz.")
+
+rus_ruleti()        
+ 
+         
 
