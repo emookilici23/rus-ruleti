@@ -29,7 +29,7 @@ def rus_ruleti():
                 print("Vuruldun")
                 print("-------")
                 print("OYUN SONA ERDİ, KAYBETTİN")
-                
+                break
                 
             elif hazne[i]==0:
                 print("Mermi çıkmadı, paçayi yırttin.")
