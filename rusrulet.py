@@ -12,9 +12,7 @@ def rus_ruleti():
         print("Rus Ruleti Oyununa Hoş Geldiniz")
         print("------------------------------------------------------------")
         print("Tabancada 6 mermi haznesi var. 1 tanesinde ise mermi.")
-    else:
-        print("Merhaba", ad, "18 yaşından küçükler oynayamaz")
-        return  
+   
 
 
         hazne = [0, 0, 0, 0, 0, 1]
