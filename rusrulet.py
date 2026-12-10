@@ -12,16 +12,16 @@ def rus_ruleti():
         print("Rus Ruleti Oyununa Hoş Geldiniz")
         print("------------------------------------------------------------")
         print("Tabancada 6 mermi haznesi var. 1 tanesinde ise mermi.")
-   
-
+    
+     
 
         hazne = [0, 0, 0, 0, 0, 1]
         random.shuffle(hazne) 
-        for i in range(6):
+        for i in range(5):
             input(f"[{i+1}] Tetiği çekmek için enter bas!:")
             print("Tetik çekiliyor!!!")
             print("___________________________________________")
-            time.sleep(1.5) 
+            time.sleep(1.5)
 
             if hazne[i] == 1:
                 print("Vuruldun")
@@ -34,7 +34,7 @@ def rus_ruleti():
                 print("<<><><><><><><><><><><><><><><><><><><><>>")
                 
             
-            else:
+        else:
              print("OYUNU KAZANDIN, TEBRİKLERR")
 
     else:
@@ -42,5 +42,4 @@ def rus_ruleti():
 
 rus_ruleti()        
  
-         
 
