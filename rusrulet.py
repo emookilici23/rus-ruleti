@@ -16,8 +16,9 @@ def rus_ruleti():
      
 
         hazne = [0, 0, 0, 0, 0, 1]
-        random.shuffle(hazne) 
-        for i in range(5):
+       
+        for i in range(6):
+            random.shuffle(hazne) 
             input(f"[{i+1}] Tetiği çekmek için enter bas!:")
             print("Tetik çekiliyor!!!")
             print("___________________________________________")
